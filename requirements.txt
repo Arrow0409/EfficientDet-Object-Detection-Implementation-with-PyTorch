@@ -1,0 +1,8 @@
+torch>=2.0
+torchvision>=0.15
+numpy
+opencv-python
+pycocotools
+tqdm
+tensorboard
+effdet  # optional: COCO-pretrained weights (coco-d0..coco-d7)

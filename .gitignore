@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+data/
+trained_models/
+tensorboard/
+predictions/
+*_bbox_results.json
+.venv/
